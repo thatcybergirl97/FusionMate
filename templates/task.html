@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Checklist</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    .header {
+      background: black;
+      color: white;
+      padding: 15px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .checklist {
+      margin: 30px auto;
+      width: 80%;
+      max-width: 500px;
+      text-align: left;
+    }
+
+    .task {
+      display: flex;
+      align-items: center;
+      margin: 15px 0;
+      font-size: 16px;
+    }
+
+    input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-right: 15px;
+      accent-color: #6a0dad; 
+    }
+
+    button {
+      background: purple;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      margin-top: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">TASK CHECKLIST</div>
+
+  <div class="checklist">
+    <form action="index.html" method="get">
+    <label class="task"><input type="checkbox"> Set up work accounts (email, Slack/Teams)</label>
+    <label class="task"><input type="checkbox"> Meet your manager and team (introductory meeting)</label>
+    <label class="task"><input type="checkbox"> Read company handbook (policies, code of conduct, leave rules)</label>
+    <label class="task"><input type="checkbox"> Complete HR paperwork (personal details, tax/bank info)</label>
+    <label class="task"><input type="checkbox"> Get familiar with workstation/tools (laptop setup, logins, access)</label>
+    <button type="submit" class="btn">Save</button>
+    </form>
+  </div>
+
+</body>
+</html>
