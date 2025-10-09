@@ -1,130 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FusionMate</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: "Segoe UI", Tahoma, sans-serif;
-      background-color: #ffffff;
-      color: #0d2c2c;
-    }
-
-    .container {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: center;
-      height: 100vh;
-      padding: 0 8%;
-    }
-
-    
-    .branding {
-      text-align: center;
-    }
-
-    .branding h1 {
-      font-size: 3.2rem;
-      font-weight: bold;
-      margin-bottom: -18px;
-    }
-
-    .p {
-      font-size: 1.2rem;
-      display: inline-block;
-      font-weight: 500;
-    }
-
-    
-    .menu {
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-      justify-content: center;
-      align-items:flex-start ;
-    }
-
-    .menu a {
-      text-decoration: none;
-      font-size: 1.1rem;
-      color: #ffffff;
-      background-color: purple;
-      padding: 13px 25px;
-      border-radius: 30px;
-      width: 100%;
-      max-width: 240px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      transition: all 0.3s ease;
-    }
-
-
-    .menu a:hover {
-      background-color: #222;
-      box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
-      transform: translateY(-2px);
-    }
-
-  
-
-    .btn {
-      margin-top: 25px;
-      margin-right: 10px;
-      padding: 12px 25px;
-      background-color: #000000;
-      color: white;
-      border: none;
-      border-radius: 25px;
-      font-size: 1rem;
-      cursor: pointer;
-      transition: 0.3s;
-    }
-
-    .btn:hover {
-      background-color: #222;
-      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
-    }
-
-    
-    footer {
-      text-align: center;
-      padding: 15px;
-      background-color: #000;
-      color: #fff;
-      font-size: 0.9rem;
-      position: fixed;
-      bottom: 0;
-      width: 100%;
-    }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fusion Mate | Welcome</title>
+  <link rel="stylesheet" href="../static/index.css"/>
 </head>
 <body>
+  <header>
+    <h1 class="logo">SwiftFusion Technologies</h1>
+    <p class="tagline">Building secure, reliable, and forward-thinking digital solutions.</p>
+  </header>
 
-  
-  <div class="container">
-    
-    <div class="branding">
-      <h1>FusionMate</h1>
-      <p>Your easy start, our swift fusion.</p>
+  <section class="hero">
+    <h2>Welcome to <span>FusionMate</span></h2>
+    <p class="intro">
+      Your internal companion here at SwiftFusion connecting you with the tools, 
+      people, and information you need to thrive at work.
+    </p>
+  </section>
+
+  <section class="about">
+    <h3>What We Do</h3>
+    <ul>
+      <li><strong>Application & Software Development:</strong> Custom apps, SaaS platforms, and internal tools built for scalability.</li>
+      <li><strong>Cloud Services & Infrastructure:</strong> Secure, reliable cloud deployment and management solutions.</li>
+      <li><strong>Cybersecurity & Service Assurance:</strong> Protecting systems, data, and operations from evolving threats.</li>
+      <li><strong>Tailored Products & Innovation:</strong> Creating unique software products for every client’s needs.</li>
+    </ul>
+  </section>
+
+  <section class="fusionmate">
+    <h3>About FusionMate</h3>
+    <p>
+      Fusion Mate is your personal workspace assistant. From accessing the company handbook, 
+      tracking tasks, to staying connected with HR. Everything is simplified here.
+    </p>
+  </section>
+  <div class="buttons">
+      <a href="signup.html" class="btn">Sign Up</a>
+      <a href="login.html" class="btn btn-secondary">Login</a>
     </div>
-
-    <div class="menu">
-      <a href="welcome.html">Welcome ➝</a>
-      <a href="profile.html">Profile Setup ➝</a>
-      <a href="handbook.html">Company Handbook ➝</a>
-      <a href="task.html">Task Checklist ➝</a>
-      <a href="contact.html">Contact Info ➝</a>
-      <a href="feedback.html">Feedback ➝</a>
-    </div>
-  </div>
-
 
   <footer>
-    © 2025 SwiftFusion Technologies – Secure. Simple. Reliable.
+    <p class="footer-text">© 2025 SwiftFusion Technologies. Secure. Simple. Reliable.</p>
   </footer>
-
 </body>
 </html>
