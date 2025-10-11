@@ -1,0 +1,23 @@
+#node_modules/
+#.env
+#sarriride-firebase-key.json
+# Node modules
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+# Ignore Firebase key
+sarriride-firebase-key.json
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# Build output
+dist/
+build/

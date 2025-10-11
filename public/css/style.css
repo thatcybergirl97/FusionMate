@@ -1,0 +1,254 @@
+/* --- Global Styles & Variables --- */
+:root {
+  --primary-color: #4a69bd;
+  --secondary-color: #1e3799;
+  --light-bg-color: #f8f9fa;
+  --dark-text-color: #343a40;
+  --light-text-color: #f8f9fa;
+  --grey-text-color: #6c757d;
+  --success-color: #28a745;
+  --error-color: #dc3545;
+  --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --border-radius: 8px;
+  --font-family: 'Poppins', sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: var(--font-family);
+  background-color: var(--light-bg-color);
+  color: var(--dark-text-color);
+  line-height: 1.6;
+}
+.container-centered {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+/* --- Form & Auth Page Styles --- */
+.auth-container {
+  max-width: 450px;
+  width: 100%;
+  background-color: #fff;
+  padding: 2.5rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--card-shadow);
+  text-align: center;
+}
+.auth-container h2 { color: var(--secondary-color); margin-bottom: 0.5rem; font-weight: 600; }
+.auth-container .subtitle { color: var(--grey-text-color); margin-bottom: 2rem; }
+.auth-form .form-group { margin-bottom: 1.25rem; text-align: left; }
+.auth-form label { display: block; margin-bottom: 0.5rem; font-weight: 500; }
+.auth-form input {
+  width: 100%; padding: 0.8rem 1rem; border: 1px solid #ced4da;
+  border-radius: var(--border-radius); font-size: 1rem; transition: border-color 0.2s;
+}
+.auth-form input:focus {
+  outline: none; border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(74, 105, 189, 0.2);
+}
+.btn {
+  display: inline-block; width: 100%; padding: 0.9rem; border: none;
+  border-radius: var(--border-radius); background-color: var(--primary-color);
+  color: #fff; font-size: 1.1rem; font-weight: 600; cursor: pointer;
+  text-align: center; text-decoration: none; transition: background-color 0.2s, transform 0.1s;
+}
+.btn:hover { background-color: var(--secondary-color); transform: translateY(-2px); }
+.auth-footer { margin-top: 1.5rem; color: var(--grey-text-color); }
+.auth-footer a { color: var(--primary-color); font-weight: 600; text-decoration: none; }
+.auth-footer a:hover { text-decoration: underline; }
+.form-helper-text { font-size: 0.8rem; color: var(--grey-text-color); margin-top: 0.5rem; text-align: left; }
+.message-box {
+    padding: 0.75rem; border-radius: var(--border-radius); margin-bottom: 1rem;
+    border: 1px solid transparent; display: none; /* Hidden by default */
+}
+.message-box.error { background-color: rgba(220, 53, 69, 0.1); color: var(--error-color); border-color: rgba(220, 53, 69, 0.2); }
+.message-box.success { background-color: rgba(40, 167, 69, 0.1); color: var(--success-color); border-color: rgba(40, 167, 69, 0.2); }
+
+/* --- Dashboard Styles --- */
+.dashboard-container {
+    display: flex; flex-direction: column; align-items: center;
+    background-color: #fff; padding: 3rem; border-radius: var(--border-radius);
+    box-shadow: var(--card-shadow); max-width: 800px;
+}
+.dashboard-branding h1 { font-size: 2.5rem; margin-bottom: 0.25rem; }
+.dashboard-branding p { color: var(--grey-text-color); margin-bottom: 2.5rem; }
+.dashboard-menu { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; width: 100%; }
+.dashboard-menu a {
+  background-color: var(--light-bg-color); padding: 1.5rem; text-decoration: none;
+  color: var(--secondary-color); font-size: 1.1rem; font-weight: 500;
+  border-radius: var(--border-radius); transition: all 0.2s ease-in-out; border: 1px solid #e0e0e0;
+}
+.dashboard-menu a:hover {
+  transform: translateY(-5px); box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  background-color: var(--primary-color); color: #fff; border-color: var(--primary-color);
+}
+
+/* --- Append this to your /public/css/style.css file --- */
+
+/* --- General Content Page Styles --- */
+.page-container {
+  width: 100%;
+  max-width: 900px;
+  background-color: #fff;
+  padding: 2rem 3rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--card-shadow);
+  margin: 2rem auto;
+}
+
+.page-header {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--secondary-color);
+  margin-bottom: 2.5rem;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 1rem;
+}
+
+.btn-home {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    margin-top: 2rem;
+    background-color: var(--grey-text-color);
+    width: auto;
+    font-size: 1rem;
+}
+
+.btn-home:hover {
+    background-color: var(--dark-text-color);
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* --- Card Styles (for Handbook, Contact) --- */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background: var(--light-bg-color);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    border-left: 5px solid var(--primary-color);
+}
+.card h2 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+.card p {
+    margin-bottom: 0.5rem;
+    color: var(--dark-text-color);
+}
+
+/* --- Task Checklist Styles --- */
+.task-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.task-list li {
+    background-color: var(--light-bg-color);
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+.task-list li:hover {
+    background-color: #e9ecef;
+}
+.task-list input[type="checkbox"] {
+    margin-right: 1rem;
+    width: 20px;
+    height: 20px;
+    accent-color: var(--primary-color);
+}
+
+/* --- Feedback & Thank You Page --- */
+.feedback-form textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: 1rem;
+    border: 1px solid #ced4da;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    font-family: var(--font-family);
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+.feedback-form .char-limit {
+    font-size: 0.8rem;
+    color: var(--grey-text-color);
+    text-align: right;
+    margin-bottom: 1.5rem;
+}
+
+.thank-you-container {
+    text-align: center;
+}
+.thank-you-container h1 {
+    color: var(--success-color);
+    font-size: 2.5rem;
+}
+
+/* --- Index/Landing Page --- */
+.landing-header {
+    text-align: center;
+    padding: 3rem 1rem;
+    background-color: #fff;
+    box-shadow: var(--card-shadow);
+    border-radius: var(--border-radius);
+    max-width: 900px;
+    margin: 2rem auto;
+}
+.landing-header .logo {
+    color: var(--secondary-color);
+    font-size: 2.5rem;
+}
+.landing-header .tagline {
+    color: var(--grey-text-color);
+    font-size: 1.1rem;
+}
+.landing-section {
+    background-color: #fff;
+    padding: 2rem;
+    margin: 2rem auto;
+    border-radius: var(--border-radius);
+    max-width: 900px;
+}
+.landing-section h2, .landing-section h3 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+}
+.landing-section span {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+.landing-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+.landing-buttons .btn {
+    width: 150px;
+}
+.landing-buttons .btn-secondary {
+    background-color: #fff;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+.landing-buttons .btn-secondary:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+    <div class="page-container">
+        <div class="page-header">FEEDBACK</div>
+        <p>Share your onboarding experience. Suggest improvements. Report Challenges.</p>
+        <div id="feedback-message"></div>
+        <form class="feedback-form" id="feedback-form">
+            <textarea id="feedbackText" name="feedbackText" maxlength="250" placeholder="Write your feedback..." required></textarea>
+            <div class="char-limit">250 characters maximum</div>
+            <button type="submit" class="btn">Save Feedback</button>
+        </form>
+    </div>
+    <script src="/js/main.js"></script>
+    <script src="js/navigation.js"></script>
+</body>
+</html>
